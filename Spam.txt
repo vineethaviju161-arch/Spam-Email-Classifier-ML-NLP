@@ -1,0 +1,7 @@
+label,message
+ham,Hello how are you
+spam,Congratulations you won a free iPhone
+ham,Meeting at 5 pm today
+spam,Claim your prize now click here
+ham,Can we talk tomorrow
+spam,You have been selected for cash reward
